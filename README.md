@@ -6,7 +6,7 @@ This project presents an exploratory data analysis of retail store performance u
 ---
 
 ## 🎯 Objectives
-- Analyse customer traffic across stores  
+- Analyse customer traffic across stores 
 - Evaluate the effectiveness of marketing spend  
 - Identify cost inefficiencies and underperforming stores  
 - Explore relationships between store size, staff, and performance  
